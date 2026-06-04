@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.donorconnect</groupId>
+    <artifactId>donorconnect-parent</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>DonorConnect - Blood Bank Microservices</name>
+    <description>Parent POM for DonorConnect microservices architecture</description>
+
+    <modules>
+        <module>eureka-server</module>
+        <module>api-gateway</module>
+        <module>config-server</module>
+        <module>auth-service</module>
+        <module>donor-service</module>
+        <module>blood-supply-service</module>
+        <module>transfusion-service</module>
+        <module>safety-service</module>
+        <module>billing-service</module>
+        <module>inventory-service</module>
+    </modules>
+</project>
